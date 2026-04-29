@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="一个简洁、响应式、支持深色和浅色模式切换的个人静态博客。" />
+  <title>我的个人博客</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#home" class="logo">MyBlog</a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#home" class="nav-link">首页</a>
+        <a href="#posts" class="nav-link">文章</a>
+        <a href="#about" class="nav-link">关于我</a>
+        <a href="#footer" class="nav-link">联系</a>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深色或浅色模式">
+        <span class="theme-icon" aria-hidden="true">🌙</span>
+        <span class="theme-text">深色模式</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow">欢迎来到我的个人空间</p>
+          <h1>你好，我是你的名字</h1>
+          <p class="hero-description">
+            这里是我的个人博客，用来记录学习笔记、项目总结、生活感悟和成长经历。
+            你可以把这里替换成自己的介绍，比如专业、方向、兴趣和目标。
+          </p>
+          <div class="hero-actions">
+            <a href="#posts" class="btn btn-primary">查看文章</a>
+            <a href="#about" class="btn btn-secondary">了解我</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="profile-card">
+            <div class="avatar">你</div>
+            <h2>你的名字</h2>
+            <p class="profile-role">学生 / 开发者 / 内容创作者</p>
+            <ul class="profile-list">
+              <li><strong>学校/公司：</strong>待填写</li>
+              <li><strong>专业/岗位：</strong>待填写</li>
+              <li><strong>兴趣方向：</strong>前端 / 后端 / AI / 写作</li>
+              <li><strong>常驻城市：</strong>待填写</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="posts" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Blog Posts</p>
+          <h2>文章列表</h2>
+          <p class="section-description">以下是示例文章卡片，后续你可以替换成自己的真实内容。</p>
+        </div>
+
+        <div class="post-grid">
+          <article class="post-card">
+            <span class="post-tag">学习笔记</span>
+            <h3>我的第一篇博客文章</h3>
+            <p>记录近期学习中的收获与思考，比如课程总结、知识点整理或者读书心得。</p>
+            <a href="#" class="post-link">继续阅读 →</a>
+          </article>
+
+          <article class="post-card">
+            <span class="post-tag">技术分享</span>
+            <h3>如何从零开始搭建一个静态博客</h3>
+            <p>从页面结构、样式设计到交互逻辑，一个简单的博客也可以拥有良好的使用体验。</p>
+            <a href="#" class="post-link">继续阅读 →</a>
+          </article>
+
+          <article class="post-card">
+            <span class="post-tag">生活随笔</span>
+            <h3>最近的生活与成长记录</h3>
+            <p>分享一些日常片段、目标规划和阶段性总结，让博客不仅有技术，也有生活温度。</p>
+            <a href="#" class="post-link">继续阅读 →</a>
+          </article>
+
+          <article class="post-card">
+            <span class="post-tag">项目总结</span>
+            <h3>一个小项目带来的经验积累</h3>
+            <p>复盘一个练手项目的过程，包括遇到的问题、解决思路以及后续可优化的方向。</p>
+            <a href="#" class="post-link">继续阅读 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container about-layout">
+        <div class="about-card">
+          <p class="section-label">About Me</p>
+          <h2>关于我</h2>
+          <p>
+            你好，我是<span class="highlight">你的名字</span>。目前正在学习和探索自己感兴趣的方向，
+            喜欢通过写博客的方式沉淀知识、记录灵感、总结经验。
+          </p>
+          <p>
+            你可以把这里改成更具体的个人介绍，例如：所学专业、擅长技能、未来目标、
+            参与过的项目经历，或者你希望别人通过博客认识到的个人特点。
+          </p>
+        </div>
+
+        <div class="about-card">
+          <p class="section-label">Quick Info</p>
+          <h2>个人信息</h2>
+          <ul class="info-list">
+            <li><strong>昵称：</strong>你的昵称</li>
+            <li><strong>邮箱：</strong>your-email@example.com</li>
+            <li><strong>GitHub：</strong>github.com/yourname</li>
+            <li><strong>个人简介：</strong>热爱学习，持续成长，保持表达。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="container footer-content">
+      <p>© 2025 我的个人博客 · 保留所有权利</p>
+      <p>联系邮箱：your-email@example.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
